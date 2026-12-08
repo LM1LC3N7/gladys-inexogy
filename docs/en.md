@@ -107,3 +107,5 @@ database).
 The API calls and the meaning of the values are ported from
 [pydiscovergy](https://github.com/jpbede/pydiscovergy) (MIT, Jan-Philipp
 Benecke); see `THIRD_PARTY_NOTICES.md`.
+
+inexogy and its logo are trademarks of inexogy smart metering GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by inexogy smart metering GmbH.

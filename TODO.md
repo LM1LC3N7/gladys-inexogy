@@ -38,6 +38,8 @@
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; header logo of https://www.inexogy.com/ (https://www.inexogy.com/wp-content/uploads/2025/11/inexogy-logo.svg, copied as is to assets/logo.svg); imprint, terms (AGB) and privacy pages searched, nothing on logos or marks, no brand or press page found; holder read in the footer: © 2026 inexogy smart metering GmbH.
+
 - **SDK `^0.16.0`** (2026-10-27, migration wave 4): 0.16.0 is on npm since
   2026-10-25 (a stale npm cache said otherwise); it adds the ai, tts and music
   types; no effect here (`poll_frequency` unused). `keywords`, `countries`

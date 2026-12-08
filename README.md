@@ -33,3 +33,5 @@ npm run cover    # cover.png, 800 x 534, plain Node
 
 Apache-2.0 (see `LICENSE`). Logic ported from pydiscovergy (MIT): see
 `THIRD_PARTY_NOTICES.md`.
+
+inexogy and its logo are trademarks of inexogy smart metering GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by inexogy smart metering GmbH.

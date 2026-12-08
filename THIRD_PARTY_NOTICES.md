@@ -64,3 +64,5 @@ gladys-p1-monitor with `maxKw` as a parameter), the `/data` store
 [gladys-p1-monitor](https://github.com/LM1LC3N7/gladys-p1-monitor) and
 [gladys-hypontech](https://github.com/LM1LC3N7/gladys-hypontech), same
 project, Apache-2.0.
+
+inexogy and its logo are trademarks of inexogy smart metering GmbH. This integration is unofficial and is not affiliated with, endorsed or sponsored by inexogy smart metering GmbH.

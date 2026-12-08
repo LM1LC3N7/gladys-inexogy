@@ -115,3 +115,5 @@ marque sont des paramètres de l'appareil (gardés dans la base de Gladys).
 Les appels à l'API et le sens des valeurs sont portés de
 [pydiscovergy](https://github.com/jpbede/pydiscovergy) (MIT, Jan-Philipp
 Benecke) ; voir `THIRD_PARTY_NOTICES.md`.
+
+inexogy et son logo sont des marques de inexogy smart metering GmbH. Cette intégration est non officielle, sans lien avec inexogy smart metering GmbH ni approuvée par inexogy smart metering GmbH.
